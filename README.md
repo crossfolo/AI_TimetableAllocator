@@ -1,2 +1,2 @@
 # AI_TimetableAllocator
-AI Timetable Allocator for college as my NEA project
+AI Timetable Allocator for my college as my NEA project
